@@ -6,7 +6,7 @@ I wanna make horror games..
 
 # 💭⚙️ | Newfies Quote:
 <!--QUOTE-START-->
-### If your going to fix something, fix it correctly.
+### I wanna become a game developer.
 <!--QUOTE-END-->
 
 # 💻 | Interests:
