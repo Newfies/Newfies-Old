@@ -6,7 +6,7 @@ I wanna make horror games..
 
 # 💭⚙️ | Newfies Quote:
 <!--QUOTE-START-->
-### Stop Killing Games!
+### F*ck **Pirate Software**
 <!--QUOTE-END-->
 
 # 💻 | Interests:
